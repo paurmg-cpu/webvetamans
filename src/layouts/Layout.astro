@@ -1,0 +1,37 @@
+---
+interface Props {
+	title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="description" content="Vetamans: Maestría y pasión en ebanistería de lujo. Especialistas en cocinas a medida, muebles personalizados y restauración de alta gama en Gandia y Valencia." />
+		<meta name="keywords" content="carpintería Gandia, muebles a medida Valencia, ebanistería de lujo, restauración de muebles Gandia, cocinas a medida Marina Alta" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+		<title>{title} | Vetamans - Ebanistería de Lujo</title>
+		
+		<!-- Open Graph / Facebook -->
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content="https://vetamans.com/" />
+		<meta property="og:title" content="{title} | Vetamans - Ebanistería de Lujo" />
+		<meta property="og:description" content="Fusión de maestría técnica y diseño contemporáneo en cada pieza de madera." />
+		<meta property="og:image" content="/og-image.jpg" />
+
+		<!-- Twitter -->
+		<meta property="twitter:card" content="summary_large_image" />
+		<meta property="twitter:url" content="https://vetamans.com/" />
+		<meta property="twitter:title" content="{title} | Vetamans - Ebanistería de Lujo" />
+		<meta property="twitter:description" content="Fusión de maestría técnica y diseño contemporáneo en cada pieza de madera." />
+		<meta property="twitter:image" content="/og-image.jpg" />
+	</head>
+	<body class="bg-vetamans-lino text-vetamans-carbon font-sans scroll-smooth">
+		<slot />
+	</body>
+</html>

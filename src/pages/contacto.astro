@@ -1,0 +1,109 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Contacto y Presupuestos">
+	<main class="pt-24 px-8 max-w-7xl mx-auto">
+		<nav class="fixed top-0 left-0 w-full bg-vetamans-lino/90 backdrop-blur-sm z-50 px-8 py-6 flex justify-between items-center max-w-7xl mx-auto">
+			<div class="text-2xl font-serif font-bold text-vetamans-nogal">VETAMANS</div>
+			<div class="flex gap-8 font-medium text-sm uppercase tracking-widest">
+				<a href="/" class="hover:text-vetamans-roble transition-colors">Inicio</a>
+				<a href="/portfolio" class="hover:text-vetamans-roble transition-colors">Portfolio</a>
+				<a href="/nosotros" class="hover:text-vetamans-roble transition-colors">Nosotros</a>
+			</div>
+		</nav>
+
+		<section class="py-20 flex flex-col lg:flex-row gap-16">
+			<!-- Columna de Información -->
+			<div class="lg:w-1/3">
+				<h1 class="text-4xl md:text-5xl font-serif text-vetamans-nogal mb-6 leading-tight">
+					Hablemos de tu <br/> <span class="italic">próximo proyecto</span>
+				</h1>
+				<p class="text-vetamans-carbon font-light text-lg mb-12 leading-relaxed">
+					Cada proyecto comienza con una conversación. Cuéntanos tu idea y transformémosla en una pieza duradera y funcional.
+				</p>
+				
+				<div class="space-y-8">
+					<div class="flex items-start gap-4">
+						<div class="text-vetamans-roble text-2xl">📍</div>
+						<div>
+							<h3 class="font-bold text-vetamans-nogal">Ubicación</h3>
+							<p class="text-vetamans-carbon font-light">Gandia, Valencia / Marina Alta</p>
+						</div>
+					</div>
+					<div class="flex items-start gap-4">
+						<div class="text-vetamans-roble text-2xl">📱</div>
+						<div>
+							<h3 class="font-bold text-vetamans-nogal">WhatsApp / Teléfono</h3>
+							<p class="text-vetamans-carbon font-light">+34 XXX XXX XXX</p>
+						</div>
+					</div>
+					<div class="flex items-start gap-4">
+						<div class="text-vetamans-roble text-2xl">✉️</div>
+						<div>
+							<h3 class="font-bold text-vetamans-nogal">Email</h3>
+							<p class="text-vetamans-carbon font-light">info@vetamans.com</p>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<!-- Columna del Formulario Segmentado -->
+			<div class="lg:w-2/3 bg-white p-8 md:p-12 rounded-sm shadow-sm border border-vetamans-roble/20">
+				<form class="space-y-8">
+					<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+						<div class="flex flex-col gap-2">
+							<label class="text-sm font-semibold text-vetamans-carbon uppercase tracking-wider">Nombre Completo</label>
+							<input type="text" placeholder="Ej. Juan Pérez" class="bg-vetamans-lino border-b border-vetamans-roble/40 p-3 focus:outline-none focus:border-vetamans-nogal transition-colors" />
+						</div>
+						<div class="flex flex-col gap-2">
+							<label class="text-sm font-semibold text-vetamans-carbon uppercase tracking-wider">Email de contacto</label>
+							<input type="email" placeholder="juan@ejemplo.com" class="bg-vetamans-lino border-b border-vetamans-roble/40 p-3 focus:outline-none focus:border-vetamans-nogal transition-colors" />
+						</div>
+					</div>
+
+					<div class="flex flex-col gap-4">
+						<label class="text-sm font-semibold text-vetamans-carbon uppercase tracking-wider">¿Qué servicio necesitas?</label>
+						<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+							<label class="cursor-pointer group">
+								<input type="radio" name="servicio" class="hidden peer" />
+								<div class="p-4 text-center border border-vetamans-roble/30 rounded-sm peer-checked:bg-vetamans-nogal peer-checked:text-vetamans-lino transition-all group-hover:border-vetamans-nogal">
+									Cocinas
+								</div>
+							</label>
+							<label class="cursor-pointer group">
+								<input type="radio" name="servicio" class="hidden peer" />
+								<div class="p-4 text-center border border-vetamans-roble/30 rounded-sm peer-checked:bg-vetamans-nogal peer-checked:text-vetamans-lino transition-all group-hover:border-vetamans-nogal">
+									Muebles Medida
+								</div>
+							</label>
+							<label class="cursor-pointer group">
+								<input type="radio" name="servicio" class="hidden peer" />
+								<div class="p-4 text-center border border-vetamans-roble/30 rounded-sm peer-checked:bg-vetamans-nogal peer-checked:text-vetamans-lino transition-all group-hover:border-vetamans-nogal">
+									Restauración
+								</div>
+							</label>
+						</div>
+					</div>
+
+					<div class="flex flex-col gap-2">
+						<label class="text-sm font-semibold text-vetamans-carbon uppercase tracking-wider">Cuéntanos tu idea</label>
+						<textarea rows="4" placeholder="Describe el proyecto, medidas aproximadas, materiales preferidos..." class="bg-vetamans-lino border border-vetamans-roble/40 p-3 focus:outline-none focus:border-vetamans-nogal transition-colors"></textarea>
+					</div>
+
+					<div class="flex flex-col gap-2">
+						<label class="text-sm font-semibold text-vetamans-carbon uppercase tracking-wider">Adjuntar Bocetos / Fotos (Opcional)</label>
+						<div class="border-2 border-dashed border-vetamans-roble/40 p-8 text-center rounded-sm hover:border-vetamans-nogal transition-colors cursor-pointer">
+							<p class="text-vetamans-carbon font-light italic">Haga clic para subir archivos o arrástrelos aquí</p>
+							<input type="file" class="hidden" />
+						</div>
+					</div>
+
+					<button type="submit" class="w-full bg-vetamans-nogal text-vetamans-lino py-4 rounded-sm font-semibold text-lg hover:bg-vetamans-carbon transition-all shadow-lg uppercase tracking-widest">
+						Enviar Solicitud de Presupuesto
+					</button>
+				</form>
+			</div>
+		</section>
+	</main>
+</Layout>
